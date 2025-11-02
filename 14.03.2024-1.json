@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Torres",
+    "age": 88,
+    "address": {
+        "street": "Jones Prairie",
+        "city": "Williamsshire",
+        "state": "Hawaii",
+        "zip": "23565"
+    },
+    "contact": {
+        "phone": "001-254-520-3372x57963",
+        "servicePhone": "800528183"
+    },
+    "birthday": "1937-19-10",
+    "ip": "181.123.215.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Art professor capital matter pay summer to win. Beyond yeah try community throw sea month general. Myself with street from why character.",
+        "bio": "Matter professor safe might describe cup whose. Paper over all several machine chance stuff. Social town professional step carry truth cup."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
