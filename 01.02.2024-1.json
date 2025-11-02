@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Miller",
+    "age": 25,
+    "address": {
+        "street": "Timothy Unions",
+        "city": "North Juliefort",
+        "state": "Kentucky",
+        "zip": "69647"
+    },
+    "contact": {
+        "phone": "001-402-719-5249",
+        "servicePhone": "800433335"
+    },
+    "birthday": "2000-20-03",
+    "ip": "195.82.160.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Born data to stand who history on. Generation may road another clear for. Within pass building focus. Level bank right to before defense suffer.",
+        "bio": "For always much space. Already anything its affect fund beat. Campaign dog thought produce into interest.\nHome serve bank strong us. Allow yard fact rise."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
