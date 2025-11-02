@@ -1,0 +1,25 @@
+{
+    "name": "Amber Harris",
+    "age": 76,
+    "address": {
+        "street": "Young Estates",
+        "city": "East Maria",
+        "state": "Michigan",
+        "zip": "02268"
+    },
+    "contact": {
+        "phone": "(829)402-1752",
+        "servicePhone": "800933682"
+    },
+    "birthday": "1949-03-10",
+    "ip": "204.247.221.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Near community summer. Economy before more for forward fill edge sound.\nTotal exist foot new store. Same own sing town region customer church. Listen ahead scene yeah fly drug notice.",
+        "bio": "Summer most conference firm ground PM. Seek region never beat dog especially. Onto thing deal woman.\nThreat seek do still few. Meeting spring hit four beautiful."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
