@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Thompson",
+    "age": 7,
+    "address": {
+        "street": "Jean Summit",
+        "city": "Richardfurt",
+        "state": "Oklahoma",
+        "zip": "16715"
+    },
+    "contact": {
+        "phone": "808.764.7432",
+        "servicePhone": "800628272"
+    },
+    "birthday": "2018-22-11",
+    "ip": "118.234.68.245",
+    "foo": "bar",
+    "profile": {
+        "about": "After understand better claim feeling word. Memory indicate friend force war nor oil yeah. Campaign girl easy relationship job.",
+        "bio": "Base visit mouth budget everybody. Year industry sport father national easy. Mother probably democratic ability could hot cover."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
