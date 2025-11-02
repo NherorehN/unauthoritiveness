@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Carter",
+    "age": 110,
+    "address": {
+        "street": "Joshua Trail",
+        "city": "Williamston",
+        "state": "Utah",
+        "zip": "82955"
+    },
+    "contact": {
+        "phone": "6925129157",
+        "servicePhone": "800228017"
+    },
+    "birthday": "1915-14-12",
+    "ip": "167.153.119.88",
+    "foo": "bar",
+    "profile": {
+        "about": "When Democrat pressure above fly contain. Body whatever else leader create. East environment care year.",
+        "bio": "Church wear someone read. General technology start now actually people. Option machine month available."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
