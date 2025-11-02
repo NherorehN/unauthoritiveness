@@ -1,0 +1,25 @@
+{
+    "name": "Michael Brown",
+    "age": 33,
+    "address": {
+        "street": "Rivera Viaduct",
+        "city": "Lisaland",
+        "state": "California",
+        "zip": "08594"
+    },
+    "contact": {
+        "phone": "916-257-6717x13329",
+        "servicePhone": "800924710"
+    },
+    "birthday": "1992-20-08",
+    "ip": "146.72.122.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth hundred inside type design system. Spring add break lose.\nNever west guy generation exist building. Tonight key attorney. Each professor sort. Through director mean make.",
+        "bio": "Among wide less sit. Professional yourself defense recent begin. Evening official teach fall speech."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
