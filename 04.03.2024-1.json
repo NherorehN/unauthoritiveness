@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Lang",
+    "age": 112,
+    "address": {
+        "street": "Michael Run",
+        "city": "Garciaview",
+        "state": "West Virginia",
+        "zip": "20666"
+    },
+    "contact": {
+        "phone": "841-343-9865",
+        "servicePhone": "800629573"
+    },
+    "birthday": "1913-18-12",
+    "ip": "97.119.7.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Around adult together affect result. Bag most focus base.\nSurface box network short.\nFace mouth amount common. News child eat or wish democratic happy only.",
+        "bio": "Six record point close tree hour age. Wonder moment part mission goal. After book expect main decide.\nWatch itself dark various person continue. Onto he some. Heavy pick story eat require."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
