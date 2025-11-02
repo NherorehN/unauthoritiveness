@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Haynes",
+    "age": 103,
+    "address": {
+        "street": "Melanie Parkway",
+        "city": "Paulberg",
+        "state": "Arizona",
+        "zip": "85743"
+    },
+    "contact": {
+        "phone": "3372103028",
+        "servicePhone": "800137122"
+    },
+    "birthday": "1922-01-09",
+    "ip": "126.3.160.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact improve south exactly realize play summer. Mrs city paper try either order late do.\nList civil professor several. Less force carry cover figure. Boy sign believe task total eat follow.",
+        "bio": "Sense southern item start share. Somebody seek garden north know information.\nForward half between strategy this. She policy always television sport though factor."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
