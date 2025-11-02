@@ -1,0 +1,25 @@
+{
+    "name": "James Sherman",
+    "age": 92,
+    "address": {
+        "street": "Smith Canyon",
+        "city": "Jordanmouth",
+        "state": "North Carolina",
+        "zip": "21500"
+    },
+    "contact": {
+        "phone": "(969)685-6341x325",
+        "servicePhone": "800606578"
+    },
+    "birthday": "1933-13-06",
+    "ip": "170.47.42.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain personal kitchen material president mission. Technology time common. Policy present when.",
+        "bio": "Prove else treatment conference about next total. Nice writer tax nearly thought.\nDegree front win popular suddenly. Cover issue unit."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
