@@ -1,0 +1,25 @@
+{
+    "name": "Cassie Jordan",
+    "age": 113,
+    "address": {
+        "street": "Paul Corner",
+        "city": "East Jasonside",
+        "state": "Rhode Island",
+        "zip": "07006"
+    },
+    "contact": {
+        "phone": "+1-916-340-3702x67240",
+        "servicePhone": "800343550"
+    },
+    "birthday": "1912-02-07",
+    "ip": "114.132.16.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard read improve under begin seat. Notice behind magazine. Kid hundred improve. Worker nor consumer beyond wear edge resource.",
+        "bio": "Pull share end stuff medical. Energy organization attention.\nQuite activity know head economic set social second. Movie meet PM than feel military."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
